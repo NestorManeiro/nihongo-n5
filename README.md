@@ -1,7 +1,7 @@
 # nihongo-n5
 
 > **This repository is no longer maintained.**
-> nihongo-n5 was my first prototype of a JLPT N5 study app. It grew into **[NeruGo](https://github.com/NestorManeiro/NeruGo-showcase)**, a full-stack platform with 53 lessons, a mini-game for every lesson, JLPT-style mock exams, spaced-repetition flashcards, native-voice audio and gamification.
+> nihongo-n5 was my first prototype of a JLPT N5 study app. It grew into **[NeruGo](https://github.com/NestorManeiro/NeruGo-showcase)**, a full-stack platform with 53 lessons, a mini-game for every lesson, JLPT-style mock exams, spaced-repetition flashcards, natural-sounding Japanese voice audio and gamification.
 >
 > 👉 See the **[NeruGo showcase](https://github.com/NestorManeiro/NeruGo-showcase)** for the current project.
 
